@@ -12,13 +12,13 @@
     "@typescript-eslint/eslint-plugin": "^1.11.0",
     "@typescript-eslint/parser": "^1.11.0",
     "chai": "^4.1.2",
-    "eslint": "^5.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^6.0.0",
     "eslint-plugin-prettier": "^3.1.0",
-    "lodash": "^4.17.0",
-    "mocha": "5.2.0",
+    "lodash": "^4.18.1",
+    "mocha": "12.0.3",
     "prettier": "^1.18.2",
-    "truffle": "5.0.21",
+    "truffle": "5.11.5",
     "typescript": "^3.5.2"
   }
 }
