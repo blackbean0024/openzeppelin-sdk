@@ -9,10 +9,10 @@
     "@openzeppelin/upgrades": "^2.5.3",
     "bignumber.js": "^7.2.0",
     "mock-stdlib": "file:../dependencies/mock-stdlib-1.1.0",
-    "truffle-hdwallet-provider": "0.0.6"
+    "truffle-hdwallet-provider": "1.0.17"
   },
   "devDependencies": {
     "@openzeppelin/cli": "^2.5.3",
-    "truffle": "^4.1.14"
+    "truffle": "^5.11.5"
   }
 }
